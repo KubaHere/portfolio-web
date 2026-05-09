@@ -2,6 +2,7 @@ import blackjackImg from '../assets/projects/blackjack.png';
 import portfolioImg from '../assets/projects/portfolio.png';
 import sysonImg from '../assets/projects/syson.png';
 import codelfluxImg from '../assets/projects/codeflux-beta.png';
+import revizoImg from '../assets/projects/revizo.png'
 
 export const projects = [
   {
@@ -39,6 +40,14 @@ export const projects = [
     techTags: ["Next.js", "TypeScript", "Tailwind CSS"],
     image: codelfluxImg,
     earlyBetaTag: true,
+  },
+  {
+    id: 5,
+    titleKey: "projects.revizo.title",
+    descriptionKey: "projects.revizo.description",
+    techTags: ["Next.js", "TypeScript", "Tailwind CSS","Supabase"],
+    image: revizoImg,
+    betaTag: true,    
   }
 ];
 

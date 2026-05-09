@@ -92,6 +92,10 @@
     "codeflux": {
       "title": "CodeFlux",
       "description": "A web application for calculating WPM, typing on custom code snippets."
+    },
+    "revizo":{
+      "title": "Revízo",
+      "description": "Reservation system for czech electricians."
     }
   },
   "contact": {

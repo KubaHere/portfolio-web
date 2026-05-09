@@ -97,6 +97,10 @@
     "codeflux":{
       "title": "CodeFlux",
       "description": "Webová aplikace pro kalkulování WPM při psaní kódových snippetů."
+    },
+    "revizo":{
+      "title": "Revízo",
+      "description": "Rezervační systém pro elektrikáře v Česku."
     }
     
   },
