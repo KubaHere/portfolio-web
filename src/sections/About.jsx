@@ -46,10 +46,10 @@ const About = () => {
                   </a>
                 </div>
                 
-                <div className="about__detail">
+                {/* <div className="about__detail">
                   <span className="about__detail-label">{t('about.experience')}:</span>
                   <span className="about__detail-value">{t('about.experienceValue')}</span>
-                  </div>
+                </div> */}
                 </div>
               </div>
               
