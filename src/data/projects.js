@@ -11,7 +11,7 @@ export const projects = [
     descriptionKey: "projects.blackjack.description",
     techTags: ["HTML", "JavaScript", "CSS"],
     image: blackjackImg,
-    liveUrl: "https://blackjack.jakubzak.tech",
+    liveUrl: "https://blackjack.zakjakub.eu",
     repoUrl: "https://github.com/KubaHere/javascript-blackjack"
   },
   {
@@ -20,7 +20,7 @@ export const projects = [
     descriptionKey: "projects.portfolio.description",
     techTags: ["React", "JavaScript", "CSS"],
     image: portfolioImg,
-    liveUrl: "https://jakubzak.tech",
+    liveUrl: "https://zakjakub.eu",
     repoUrl: "https://github.com/KubaHere/portfolio-web"
   },
   {
@@ -30,7 +30,6 @@ export const projects = [
     techTags: ["React", "JavaScript", "CSS"],
     image: sysonImg,
     betaTag: true,
-    liveUrl: "https://syson.jakubzak.tech",
     repoUrl: "https://github.com/KubaHere/syson-web"
   },
   {
