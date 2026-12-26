@@ -112,6 +112,7 @@ const Contact = () => {
                   <h3>Email</h3>
                   <a href="mailto:jakub.zak@gmail.com" className="contact__info-link">
                     jakub.zak@gmail.com
+                  </a>
                 </div>
               </div>
               
