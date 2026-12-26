@@ -110,9 +110,8 @@ const Contact = () => {
                 <div className="contact__info-icon">📧</div>
                 <div className="contact__info-content">
                   <h3>Email</h3>
-                  <a href="mailto:jakub.zak@dbpointsystems.cz" className="contact__info-link">
-                    jakub.zak@dbpointsystems.cz
-                  </a>
+                  <a href="mailto:jakub.zak@gmail.com" className="contact__info-link">
+                    jakub.zak@gmail.com
                 </div>
               </div>
               
